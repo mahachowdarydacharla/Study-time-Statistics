@@ -1,0 +1,13 @@
+ILLUSTRATIVE WALKTHROUGH (not verified against Sheet 3)
+Input: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Paired marks: [42.0, 48.0, 55.0, 62.0, 68.0, 74.0, 81.0, 88.0]
+mean: 2.812500
+median: 2.750000
+population_variance: 1.558594
+sample_variance: 1.781250
+population_sd: 1.248437
+sample_sd: 1.334635
+Dot product: 1606.000000
+Population covariance: 18.640625
+Correlation: 0.994997
+Baseline learning rate 0.01: initial loss 4417.750000; final loss 79.907116
